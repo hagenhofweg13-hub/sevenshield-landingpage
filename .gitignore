@@ -380,3 +380,6 @@ github-recovery-codes*
 # Hilfsdateien, die nicht auf die Internetseite gehoeren
 deploy.bat
 website-update/
+
+# Von Claude abgelegte Dateien, nicht hochladen
+Claude outputs/
