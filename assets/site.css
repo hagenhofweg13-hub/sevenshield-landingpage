@@ -229,7 +229,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 
 #impressum,#datenschutz,#nutzungsbedingungen,#nutzungsbedingungen-sevenerase{display:none;padding-top:64px;padding-bottom:104px}
 #impressum:target,#datenschutz:target,#nutzungsbedingungen:target,#nutzungsbedingungen-sevenerase:target{display:block}
 .legal-placeholder{max-width:76ch}
-.legal-placeholder h2{font-size:34px}
+.legal-placeholder h2{font-size:clamp(25px,7.6vw,34px)}
 .legal-placeholder p{margin:0 0 14px;color:var(--muted);overflow-wrap:break-word}
 .legal-placeholder strong{color:var(--text)}
 
