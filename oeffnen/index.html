@@ -24,10 +24,11 @@
   .wrap { max-width: 640px; margin: 0 auto; padding: 0 16px; }
   header { background: var(--void); border-bottom: 1px solid var(--line); }
   header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 64px; }
-  .brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 600; font-size: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 600; font-size: 18px; min-height: 44px; }
   .brand svg { width: 34px; height: 34px; }
-  .lang { font-size: 14px; color: var(--text-muted); }
-  .lang button { background: none; border: 0; color: var(--text-muted); font: inherit; padding: 6px 4px; cursor: pointer; }
+  .lang { display: flex; font-size: 0; color: var(--text-muted); }
+  .lang button { background: none; border: 0; color: var(--text-muted); font: inherit; font-size: 14px; min-width: 34px; min-height: 44px; padding: 6px 4px; cursor: pointer; }
+  @media (min-width: 375px) { .lang button { min-width: 44px; } }
   .lang button[aria-current="true"] { color: var(--accent); font-weight: 600; }
   main { padding: 28px 0 40px; }
   h1 { font-size: 26px; line-height: 1.2; margin: 0 0 10px; }
@@ -39,7 +40,7 @@
     border: 1px dashed #3a4047; border-radius: var(--radius); padding: 14px; background: var(--surface-2);
   }
   .drop.over { border-color: var(--accent); }
-  .drop .fname { flex: 1 1 140px; min-width: 0; overflow-wrap: anywhere; color: var(--text-muted); font-size: 15px; }
+  .drop .fname { flex: 1 1 140px; min-width: 0; overflow-wrap: anywhere; color: #A3A9B0; font-size: 15px; }
   .drop .fname.set { color: var(--text); }
   .row { display: flex; gap: 8px; }
   input[type=password], input[type=text] {
@@ -53,7 +54,7 @@
   }
   .btn-primary { background: var(--accent); color: #07240f; border-color: var(--accent); width: 100%; margin-top: 16px; }
   .btn-primary:disabled { opacity: .5; cursor: default; }
-  .btn-small { padding: 8px 12px; min-height: 40px; }
+  .btn-small { padding: 8px 12px; min-height: 44px; }
   .status { margin-top: 14px; font-size: 15px; min-height: 22px; }
   .status.err { color: var(--danger); }
   .status.busy { color: var(--text-muted); }
@@ -142,7 +143,7 @@
     <p data-t="trCsp"></p>
     <p><a class="btn btn-small" href="SevenShield-Oeffnen-Offline.html" download data-t="trDownload"></a></p>
     <p data-t="trHashLabel"></p>
-    <code id="trHash">0b2ce5d7ab14d454815cda22127d9061032dc23754e038e996cea51b2549a26d</code>
+    <code id="trHash">9745605c4ab795131da777f7efbeb467fb8393dfa53b6feb3b02cf903f1b677a</code>
     <p data-t="trVerify"></p>
   </details>
 <!--TRUST-END-->
