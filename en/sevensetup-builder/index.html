@@ -103,7 +103,7 @@
       "name": "How do I get a licence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Click “Order licence” in the program or write to support@sevenshield.de and give your computer ID. You receive the invoice and a licence file (.lic) by email and load the file in the program. A SevenShield or SevenErase licence does not apply to the builder."
+        "text": "Click “Lizenz bestellen” (order licence) in the program or write to support@sevenshield.de and give your computer ID. You receive the invoice and a licence file (.lic) by email and load the file in the program. A SevenShield or SevenErase licence does not apply to the builder."
       }
     },
     {
@@ -111,7 +111,7 @@
       "name": "What happens when the trial ends?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Starting, loading and saving details remain possible. Only “Create setup” is locked until a licence file is installed. Setups that were already created are not affected."
+        "text": "Starting, loading and saving details remain possible. Only creating setups is locked until a licence file is installed. Setups that were already created are not affected."
       }
     },
     {
@@ -127,7 +127,7 @@
       "name": "Are there any limitations?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only 64-bit (win-x64) is supported, the setup has a dark design and the builder itself is digitally signed. The created Setup.exe is only signed if you sign it with your own certificate, otherwise Windows may show a warning on first launch."
+        "text": "The builder and the setups it creates are available in German only. Only 64-bit (win-x64) is supported, the setup has a dark design and the builder itself is digitally signed. The created Setup.exe is only signed if you sign it with your own certificate, otherwise Windows may show a warning on first launch."
       }
     }
   ]
@@ -202,7 +202,7 @@
 
           <p class="erase-note">
             <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="#8B9198" stroke-width="1.3"/><path d="M8 7v4.2M8 4.8v.1" stroke="#8B9198" stroke-width="1.5" stroke-linecap="round"/></svg>
-            <span>The builder needs the .NET 8 Desktop Runtime on your computer, the setups it creates do not. The builder is digitally signed. Setups created with it show a security warning on first launch unless you sign them with your own certificate. Start them via ‘More info’ and then ‘Run anyway’.</span>
+            <span>The interface of the builder and of the setups it creates is available in German only. The builder needs the .NET 8 Desktop Runtime on your computer, the setups it creates do not. The builder is digitally signed. Setups created with it show a security warning on first launch unless you sign them with your own certificate. Start them via ‘More info’ and then ‘Run anyway’.</span>
           </p>
         </div>
         
@@ -233,7 +233,7 @@
           <li><strong>Start</strong>Open SevenSetupBuilder.exe.</li>
           <li><strong>Choose the folder</strong>Choose the finished program folder, for example the publish folder, and the main program from the list.</li>
           <li><strong>Check the details</strong>Check name, version and publisher. Optionally choose a logo, licence text and accent colour.</li>
-          <li><strong>Create</strong>Decide what the setup should offer and click “Create only” or “Create and install”.</li>
+          <li><strong>Create</strong>Decide what the setup should offer and click “Nur erstellen” (create only) or “Erstellen und installieren” (create and install).</li>
         </ol>
     </div>
   </section>
@@ -283,7 +283,7 @@
         <div>
           <ul class="buy-list">
           <li><strong>14-day trial</strong> with all features, no sign-up (download above)</li>
-          <li><strong>Ordering:</strong> click “Order license” in the program or request it by email and give your computer ID</li>
+          <li><strong>Ordering:</strong> click “Lizenz bestellen” (order licence) in the program or request it by email and give your computer ID</li>
           <li><strong>Invoice and license file (.lic)</strong> by email. A SevenShield or SevenErase license does not apply to the Builder</li>
           </ul>
           <a class="btn-primary" href="mailto:support@sevenshield.de?subject=SevenSetup%20Builder%20license&amp;body=Hello%2C%0A%0AI%20would%20like%20to%20purchase%20a%20license%20for%20the%20SevenSetup%20Builder%20%28EUR%2099%29.%0A%0AName%20/%20company%3A%0AInvoice%20address%3A%0AComputer%20ID%20%28from%20the%20program%29%3A%0A">Request a license by email</a>
@@ -298,9 +298,9 @@
       <h2>Updates, command line and license</h2>
       <div class="erase-extras">
           <p><strong>Updates:</strong> The internal ID is derived from the name. For an update, build the new setup with the same name and a higher version. The setup keeps the folder and type of the installation, closes the running program after asking and removes files of the previous version that no longer exist. It warns if a newer version is already installed.</p>
-          <p><strong>Logo and colour in the program:</strong> With the option “Use the logo for shortcuts and the program as well” the setup places logo and icon next to the exe. Shortcuts and the entry in “Installed apps” use this icon. Your program can take the logo and accent colour from it if it supports that.</p>
+          <p><strong>Logo and colour in the program:</strong> With the option “Logo auch für Verknüpfungen und das Programm verwenden” (use the logo for shortcuts and the program as well) the setup places logo and icon next to the exe. Shortcuts and the entry in “Installed apps” use this icon. Your program can take the logo and accent colour from it if it supports that.</p>
           <p><strong>Command line:</strong> Setup.exe /silent [/allusers] [/dir=C:\Path] [/autostart] [/nodesktop] [/force]. The return value is 0 on success.</p>
-          <p><strong>Trial and licence:</strong> 14 days from the first start with all features. Afterwards starting, loading and saving details remain possible, only “Create setup” is locked until a licence file (.lic) is installed. Setups already created are not affected. “Order licence” in the program opens an email with your computer ID.</p>
+          <p><strong>Trial and licence:</strong> 14 days from the first start with all features. Afterwards starting, loading and saving details remain possible, only creating setups is locked until a licence file (.lic) is installed. Setups already created are not affected. “Lizenz bestellen” (order licence) in the program opens an email with your computer ID.</p>
         </div>
     </div>
   </section>
@@ -312,6 +312,7 @@
             <span class="mono-label">Technical data</span>
             <dl>
               <dt>System</dt><dd>Windows 10 / 11, 64-bit</dd>
+              <dt>Language</dt><dd>Builder and created setups: German only</dd>
               <dt>Requirement</dt><dd>Builder: .NET 8 Desktop Runtime. Created setups: none</dd>
               <dt>Size</dt><dd>created setup about 70 MB base size plus your program files</dd>
               <dt>Price</dt><dd>14-day trial with all features, then a one-time €99 for one computer (as a small business under § 19 UStG, no VAT is shown)</dd>
@@ -356,11 +357,11 @@
         </details>
         <details>
           <summary>How do I get a licence?</summary>
-          <p>Click “Order licence” in the program or write to <a href="mailto:support@sevenshield.de?subject=SevenSetup%20Builder%20licence%20request">support@sevenshield.de</a> and give your computer ID. You receive the invoice and a licence file (.lic) by email and load the file in the program. A SevenShield or SevenErase licence does not apply to the builder.</p>
+          <p>Click “Lizenz bestellen” (order licence) in the program or write to <a href="mailto:support@sevenshield.de?subject=SevenSetup%20Builder%20licence%20request">support@sevenshield.de</a> and give your computer ID. You receive the invoice and a licence file (.lic) by email and load the file in the program. A SevenShield or SevenErase licence does not apply to the builder.</p>
         </details>
         <details>
           <summary>What happens when the trial ends?</summary>
-          <p>Starting, loading and saving details remain possible. Only “Create setup” is locked until a licence file is installed. Setups that were already created are not affected.</p>
+          <p>Starting, loading and saving details remain possible. Only creating setups is locked until a licence file is installed. Setups that were already created are not affected.</p>
         </details>
         <details>
           <summary>Can I run the setup without a user interface?</summary>
@@ -368,7 +369,7 @@
         </details>
         <details>
           <summary>Are there any limitations?</summary>
-          <p>Only 64-bit (win-x64) is supported, the setup has a dark design and the builder itself is digitally signed. The created Setup.exe is only signed if you sign it with your own certificate, otherwise Windows may show a warning on first launch.</p>
+          <p>The builder and the setups it creates are available in German only. Only 64-bit (win-x64) is supported, the setup has a dark design and the builder itself is digitally signed. The created Setup.exe is only signed if you sign it with your own certificate, otherwise Windows may show a warning on first launch.</p>
         </details>
       </div>
     </div>

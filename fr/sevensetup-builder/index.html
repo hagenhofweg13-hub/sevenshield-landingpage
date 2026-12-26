@@ -103,7 +103,7 @@
       "name": "Comment obtenir une licence ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cliquez sur « Commander une licence » dans le programme ou écrivez à support@sevenshield.de en indiquant l’identifiant de votre ordinateur. Vous recevez la facture et un fichier de licence (.lic) par e-mail et chargez le fichier dans le programme. Une licence SevenShield ou SevenErase ne s’applique pas au Builder."
+        "text": "Cliquez sur « Lizenz bestellen » (commander une licence) dans le programme ou écrivez à support@sevenshield.de en indiquant l’identifiant de votre ordinateur. Vous recevez la facture et un fichier de licence (.lic) par e-mail et chargez le fichier dans le programme. Une licence SevenShield ou SevenErase ne s’applique pas au Builder."
       }
     },
     {
@@ -111,7 +111,7 @@
       "name": "Que se passe-t-il à la fin de l’essai ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le démarrage, le chargement et l’enregistrement des informations restent possibles. Seul « Créer le setup » est bloqué jusqu’à l’installation d’un fichier de licence. Les setups déjà créés ne sont pas concernés."
+        "text": "Le démarrage, le chargement et l’enregistrement des informations restent possibles. Seule la création de setups est bloquée jusqu’à l’installation d’un fichier de licence. Les setups déjà créés ne sont pas concernés."
       }
     },
     {
@@ -127,7 +127,7 @@
       "name": "Y a-t-il des limites ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Seul le 64 bits (win-x64) est pris en charge, le setup a un design sombre et le Builder lui-même est signé numériquement. La Setup.exe créée n’est signée que si vous la signez avec votre propre certificat, sinon Windows peut afficher un avertissement au premier démarrage."
+        "text": "Le Builder et les setups créés sont disponibles uniquement en allemand. Seul le 64 bits (win-x64) est pris en charge, le setup a un design sombre et le Builder lui-même est signé numériquement. La Setup.exe créée n’est signée que si vous la signez avec votre propre certificat, sinon Windows peut afficher un avertissement au premier démarrage."
       }
     }
   ]
@@ -202,7 +202,7 @@
 
           <p class="erase-note">
             <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="#8B9198" stroke-width="1.3"/><path d="M8 7v4.2M8 4.8v.1" stroke="#8B9198" stroke-width="1.5" stroke-linecap="round"/></svg>
-            <span>Le Builder nécessite le runtime .NET 8 Desktop sur votre ordinateur, les setups créés n’en ont pas besoin. Le Builder est signé numériquement. Les setups créés affichent un avertissement de sécurité au premier démarrage tant que vous ne les signez pas avec votre propre certificat. Démarrez-les via « Informations complémentaires » puis « Exécuter quand même ».</span>
+            <span>L’interface du Builder et des setups créés est disponible uniquement en allemand. Le Builder nécessite le runtime .NET 8 Desktop sur votre ordinateur, les setups créés n’en ont pas besoin. Le Builder est signé numériquement. Les setups créés affichent un avertissement de sécurité au premier démarrage tant que vous ne les signez pas avec votre propre certificat. Démarrez-les via « Informations complémentaires » puis « Exécuter quand même ».</span>
           </p>
         </div>
         
@@ -233,7 +233,7 @@
           <li><strong>Démarrer</strong>Ouvrir SevenSetupBuilder.exe.</li>
           <li><strong>Choisir le dossier</strong>Choisir le dossier de programme terminé, par exemple le dossier publish, et le programme principal dans la liste.</li>
           <li><strong>Vérifier les informations</strong>Contrôler le nom, la version et l’éditeur. Au choix, sélectionner un logo, un texte de licence et une couleur d’accentuation.</li>
-          <li><strong>Créer</strong>Définir ce que le setup doit proposer, puis cliquer sur « Créer seulement » ou « Créer et installer ».</li>
+          <li><strong>Créer</strong>Définir ce que le setup doit proposer, puis cliquer sur « Nur erstellen » (créer seulement) ou « Erstellen und installieren » (créer et installer).</li>
         </ol>
     </div>
   </section>
@@ -283,7 +283,7 @@
         <div>
           <ul class="buy-list">
           <li><strong>14 jours d’essai</strong> avec toutes les fonctions, sans inscription (téléchargement ci-dessus)</li>
-          <li><strong>Commande :</strong> cliquez sur « Commander une licence » dans le programme ou demandez-la par e-mail en indiquant l’identifiant de votre ordinateur</li>
+          <li><strong>Commande :</strong> cliquez sur « Lizenz bestellen » (commander une licence) dans le programme ou demandez-la par e-mail en indiquant l’identifiant de votre ordinateur</li>
           <li><strong>Facture et fichier de licence (.lic)</strong> par e-mail. Une licence SevenShield ou SevenErase ne s’applique pas au Builder</li>
           </ul>
           <a class="btn-primary" href="mailto:support@sevenshield.de?subject=Licence%20SevenSetup%20Builder&amp;body=Bonjour%2C%0A%0AJe%20souhaite%20acheter%20une%20licence%20pour%20le%20SevenSetup%20Builder%20%2899%20EUR%29.%0A%0ANom%20/%20soci%C3%A9t%C3%A9%20%3A%0AAdresse%20de%20facturation%20%3A%0AIdentifiant%20de%20l%E2%80%99ordinateur%20%28dans%20le%20programme%29%20%3A%0A">Demander une licence par e-mail</a>
@@ -298,9 +298,9 @@
       <h2>Mises à jour, ligne de commande et licence</h2>
       <div class="erase-extras">
           <p><strong>Mises à jour :</strong> L’identifiant interne est formé à partir du nom. Pour une mise à jour, créez le nouveau setup avec le même nom et une version supérieure. Le setup conserve le dossier et le type d’installation, ferme le programme en cours après confirmation et supprime les fichiers de la version précédente qui n’existent plus. Il avertit si une version plus récente est déjà installée.</p>
-          <p><strong>Logo et couleur dans le programme :</strong> Avec l’option « Utiliser le logo aussi pour les raccourcis et le programme », le setup place le logo et l’icône à côté de l’exe. Les raccourcis et l’entrée dans « Applications installées » utilisent cette icône. Votre programme peut en reprendre le logo et la couleur d’accentuation s’il le prend en charge.</p>
+          <p><strong>Logo et couleur dans le programme :</strong> Avec l’option « Logo auch für Verknüpfungen und das Programm verwenden » (utiliser le logo aussi pour les raccourcis et le programme), le setup place le logo et l’icône à côté de l’exe. Les raccourcis et l’entrée dans « Applications installées » utilisent cette icône. Votre programme peut en reprendre le logo et la couleur d’accentuation s’il le prend en charge.</p>
           <p><strong>Ligne de commande :</strong> Setup.exe /silent [/allusers] [/dir=C:\Chemin] [/autostart] [/nodesktop] [/force]. La valeur de retour est 0 en cas de succès.</p>
-          <p><strong>Essai et licence :</strong> 14 jours à partir du premier démarrage avec toutes les fonctions. Ensuite, le démarrage, le chargement et l’enregistrement des informations restent possibles, seul « Créer le setup » est bloqué jusqu’à l’installation d’un fichier de licence (.lic). Les setups déjà créés ne sont pas concernés. « Commander une licence » dans le programme ouvre un e-mail avec l’identifiant de votre ordinateur.</p>
+          <p><strong>Essai et licence :</strong> 14 jours à partir du premier démarrage avec toutes les fonctions. Ensuite, le démarrage, le chargement et l’enregistrement des informations restent possibles, seule la création de setups est bloquée jusqu’à l’installation d’un fichier de licence (.lic). Les setups déjà créés ne sont pas concernés. « Lizenz bestellen » (commander une licence) dans le programme ouvre un e-mail avec l’identifiant de votre ordinateur.</p>
         </div>
     </div>
   </section>
@@ -312,6 +312,7 @@
             <span class="mono-label">Caractéristiques techniques</span>
             <dl>
               <dt>Système</dt><dd>Windows 10 / 11, 64 bits</dd>
+              <dt>Langue</dt><dd>Builder et setups créés : allemand uniquement</dd>
               <dt>Prérequis</dt><dd>Builder : runtime .NET 8 Desktop. Setups créés : aucun</dd>
               <dt>Taille</dt><dd>setup créé : environ 70 Mo de base, plus les fichiers de votre programme</dd>
               <dt>Prix</dt><dd>14 jours d’essai avec toutes les fonctions, puis 99 € une seule fois pour un ordinateur (en tant que petite entreprise selon le § 19 UStG, sans TVA facturée)</dd>
@@ -356,11 +357,11 @@
         </details>
         <details>
           <summary>Comment obtenir une licence ?</summary>
-          <p>Cliquez sur « Commander une licence » dans le programme ou écrivez à <a href="mailto:support@sevenshield.de?subject=Demande%20de%20licence%20SevenSetup%20Builder">support@sevenshield.de</a> en indiquant l’identifiant de votre ordinateur. Vous recevez la facture et un fichier de licence (.lic) par e-mail et chargez le fichier dans le programme. Une licence SevenShield ou SevenErase ne s’applique pas au Builder.</p>
+          <p>Cliquez sur « Lizenz bestellen » (commander une licence) dans le programme ou écrivez à <a href="mailto:support@sevenshield.de?subject=Demande%20de%20licence%20SevenSetup%20Builder">support@sevenshield.de</a> en indiquant l’identifiant de votre ordinateur. Vous recevez la facture et un fichier de licence (.lic) par e-mail et chargez le fichier dans le programme. Une licence SevenShield ou SevenErase ne s’applique pas au Builder.</p>
         </details>
         <details>
           <summary>Que se passe-t-il à la fin de l’essai ?</summary>
-          <p>Le démarrage, le chargement et l’enregistrement des informations restent possibles. Seul « Créer le setup » est bloqué jusqu’à l’installation d’un fichier de licence. Les setups déjà créés ne sont pas concernés.</p>
+          <p>Le démarrage, le chargement et l’enregistrement des informations restent possibles. Seule la création de setups est bloquée jusqu’à l’installation d’un fichier de licence. Les setups déjà créés ne sont pas concernés.</p>
         </details>
         <details>
           <summary>Puis-je exécuter le setup sans interface ?</summary>
@@ -368,7 +369,7 @@
         </details>
         <details>
           <summary>Y a-t-il des limites ?</summary>
-          <p>Seul le 64 bits (win-x64) est pris en charge, le setup a un design sombre et le Builder lui-même est signé numériquement. La Setup.exe créée n’est signée que si vous la signez avec votre propre certificat, sinon Windows peut afficher un avertissement au premier démarrage.</p>
+          <p>Le Builder et les setups créés sont disponibles uniquement en allemand. Seul le 64 bits (win-x64) est pris en charge, le setup a un design sombre et le Builder lui-même est signé numériquement. La Setup.exe créée n’est signée que si vous la signez avec votre propre certificat, sinon Windows peut afficher un avertissement au premier démarrage.</p>
         </details>
       </div>
     </div>
