@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SevenShield: Ordnerverschlüsselung, die sich wie Windows anfühlt</title>
-<meta name="description" content="SevenShield verschlüsselt Ordner mit AES-256-GCM und Argon2id. Rechtsklick, Passwort, fertig. Auch E-Mail-Texte und Anhänge lassen sich verschlüsseln. Für Kanzleien, Praxen, Ingenieur- und Laborbetriebe. Dazu kostenlos: SevenErase zum sicheren Löschen von Dateien.">
+<meta name="description" content="SevenShield verschlüsselt Ordner mit AES-256-GCM und Argon2id. Hineinziehen, Passwort, fertig. Auch E-Mail-Texte und Anhänge lassen sich verschlüsseln. Für Kanzleien, Praxen, Ingenieur- und Laborbetriebe. Dazu kostenlos: SevenErase zum sicheren Löschen von Dateien.">
 
 <!-- Sagt Google eindeutig, welche Adresse die offizielle ist. Wichtig,
      falls die Seite jemals über mehrere Adressen erreichbar ist
@@ -30,7 +30,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sevenshield.de/">
 <meta property="og:title" content="SevenShield: Ordnerverschlüsselung, die sich wie Windows anfühlt">
-<meta property="og:description" content="SevenShield verschlüsselt Ordner mit AES-256-GCM und Argon2id. Rechtsklick, Passwort, fertig. Auch E-Mail-Texte und Anhänge lassen sich verschlüsseln. Für Kanzleien, Praxen, Ingenieur- und Laborbetriebe.">
+<meta property="og:description" content="SevenShield verschlüsselt Ordner mit AES-256-GCM und Argon2id. Hineinziehen, Passwort, fertig. Auch E-Mail-Texte und Anhänge lassen sich verschlüsseln. Für Kanzleien, Praxen, Ingenieur- und Laborbetriebe.">
 <meta property="og:image" content="https://sevenshield.de/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -39,7 +39,7 @@
 <!-- Twitter/X-Kartenformat, nutzt dieselben Angaben wie Open Graph. -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SevenShield: Ordnerverschlüsselung, die sich wie Windows anfühlt">
-<meta name="twitter:description" content="SevenShield verschlüsselt Ordner mit AES-256-GCM und Argon2id. Rechtsklick, Passwort, fertig. Auch E-Mail-Texte und Anhänge lassen sich verschlüsseln. Für Kanzleien, Praxen, Ingenieur- und Laborbetriebe.">
+<meta name="twitter:description" content="SevenShield verschlüsselt Ordner mit AES-256-GCM und Argon2id. Hineinziehen, Passwort, fertig. Auch E-Mail-Texte und Anhänge lassen sich verschlüsseln. Für Kanzleien, Praxen, Ingenieur- und Laborbetriebe.">
 <meta name="twitter:image" content="https://sevenshield.de/og-image.png">
 
 <!-- Strukturierte Daten (Schema.org): sagt Google explizit, dass es
@@ -57,6 +57,7 @@
   "offers": {
     "@type": "Offer",
     "price": "59.00",
+    "validFrom": "2027-01-18",
     "priceCurrency": "EUR"
   }
 }
@@ -69,7 +70,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="sevenshield_apple-touch-icon.png">
 <meta name="theme-color" content="#101214">
 <link rel="preload" href="fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=2">
+<link rel="stylesheet" href="assets/site.css?v=3">
 </head>
 <body class="p-shield">
 
@@ -110,20 +111,21 @@
   <section class="hero">
     <div class="wrap">
       <div>
-        <!-- Countdown zum Verkaufsstart. Das Datum steht nur hier in
-             data-launch (Format JJJJ-MM-TT, deutsche Zeit). Ohne JavaScript
-             bleibt der Text in der Klammer sichtbar. -->
-        <div class="eyebrow" id="launch" data-launch="2027-01-18"
+        <!-- Countdown zum Verkaufsstart. Das Datum steht in assets/site.js (LAUNCH).
+             Ohne JavaScript bleibt der Text in der Klammer sichtbar. -->
+        <div class="eyebrow" id="launch"
              data-many="Verfügbar in {n} Tagen"
              data-one="Verfügbar ab morgen"
              data-today="Ab heute verfügbar"
-             data-soon="In Kürze verfügbar">Verfügbar ab 18. Januar 2027</div>
-        <h1>Daten und Ordner sicher verschlüsseln.</h1>
-        <p class="lede">Rechtsklick, Passwort, fertig. SevenShield verschlüsselt Daten und ganze Ordner direkt auf Ihrem PC. Perfekt für Kanzleien, Praxen und Betriebe, die mit sensiblen Unterlagen arbeiten, nicht mit Kryptografie.</p>
+             data-now="Jetzt verfügbar">Verfügbar ab 18. Januar 2027</div>
+        <h1>Ihre Akten.<br>Nur für Ihre&nbsp;Augen.</h1>
+        <p class="lede">Hineinziehen, Passwort, fertig. SevenShield verschlüsselt Dateien und ganze Ordner direkt auf Ihrem PC. Gemacht für Kanzleien, Praxen und Betriebe ohne eigene IT-Abteilung.</p>
 
         <div class="hero-actions">
-          <a class="btn-primary" href="mailto:support@sevenshield.de?subject=SevenShield%20vormerken&amp;body=Guten%20Tag%2C%0A%0Abitte%20informieren%20Sie%20mich%2C%20sobald%20SevenShield%20erh%C3%A4ltlich%20ist.%0A%0AName%20/%20Firma%3A%0A">Per E-Mail vormerken</a>
-          <span class="hint">59 € einmalig. Kurze Antwort, kein Newsletter.</span>
+          <a class="btn-primary" data-until-launch href="mailto:support@sevenshield.de?subject=SevenShield%20vormerken&amp;body=Guten%20Tag%2C%0A%0Abitte%20informieren%20Sie%20mich%2C%20sobald%20SevenShield%20erh%C3%A4ltlich%20ist.%0A%0AName%20/%20Firma%3A%0A">Per E-Mail vormerken</a>
+          <span class="hint" data-until-launch>59 € einmalig. Kurze Antwort, kein Newsletter.</span>
+          <a class="btn-primary" data-from-launch hidden href="https://github.com/hagenhofweg13-hub/sevenshield-landingpage/releases/latest/download/SevenShield-Setup.exe">SevenShield herunterladen</a>
+          <span class="hint" data-from-launch hidden>Entschlüsseln kostenlos. Lizenz zum Verschlüsseln 59 € einmalig.</span>
         </div>
 
         <div class="hero-facts">
@@ -142,7 +144,7 @@
 
   <section class="cut">
     <div class="wrap">
-      <div class="cut-text"><h2>Ziehen Sie den Schild über die Akte.</h2><p>Links liegt die Gesprächsnotiz offen. Rechts sehen Sie, was ohne Passwort davon übrig bleibt. Der Dateiname bleibt sichtbar. Wählen Sie bei vertraulichen Unterlagen vor dem Verschlüsseln einen neutralen Namen.</p></div>
+      <div class="cut-text"><h2>Ziehen Sie den Schild über die Akte.</h2><p>Links die offene Gesprächsnotiz. Rechts das, was ohne Passwort davon übrig bleibt. Nur der Dateiname bleibt sichtbar: Wählen Sie bei vertraulichen Unterlagen vor dem Verschlüsseln einen neutralen Namen.</p></div>
       <div class="stage-box">
         <div class="stage">
           <div class="st-a" aria-hidden="true"><p class="st-file">Mandantenakte_Fischer.pdf</p><p class="st-title">Mandantenakte Fischer</p><p class="st-sub">Gesprächsnotiz vom 12. Oktober</p><p>Frau Fischer möchte den Kaufvertrag für das Haus prüfen lassen. Der Verkäufer verlangt eine Anzahlung, bevor die Finanzierung steht.</p><p><mark>Vertraulich: Unsere Obergrenze liegt bei 385.000 €. Die Gegenseite weiß das nicht.</mark></p><p>Nächster Termin am 4. November, 10 Uhr</p></div>
@@ -161,16 +163,16 @@
       <div class="xrow">
         <div class="xtext">
       <div class="section-head">
-        <h2>Verschlüsselt verschicken statt nur ablegen</h2>
-        <p>Ein gesperrter Ordner lässt sich ganz normal per E-Mail, USB-Stick oder Cloud-Speicher weitergeben. Der Empfänger braucht nur SevenShield und das richtige Passwort, um ihn zu öffnen. So schützt SevenShield sensible Unterlagen auch auf dem Übertragungsweg, nicht nur auf der Festplatte.</p>
+        <h2>Verschickt.<br>Und trotzdem verschlossen.</h2>
+        <p>Verschlüsselte Dateien geben Sie per E-Mail, USB-Stick oder Cloud-Speicher weiter, verschlüsselte Ordner per USB-Stick oder Cloud-Speicher. Der Schutz reist mit. Zum Öffnen braucht der Empfänger SevenShield für Windows und das richtige Passwort. Das Entschlüsseln ist kostenlos.</p>
       </div>
       <div class="exchange-tip">
         <span class="mono-label">Wichtig beim Versand</span>
         <p>Passwort über einen anderen Kanal weitergeben als die Datei selbst, zum Beispiel telefonisch statt in derselben E-Mail. Sonst verliert die Verschlüsselung ihren Zweck.</p>
       </div>
       <div class="exchange-tip">
-        <span class="mono-label">Auf dem Handy lesen</span>
-        <p>Der Empfänger braucht keine Installation. Die Datei im Browser öffnen, Passwort eingeben, fertig: <a href="https://sevenshield.de/oeffnen/?lang=de">sevenshield.de/oeffnen</a>. Alles läuft auf dem Gerät, nichts wird hochgeladen. Auf Wunsch gibt es die Seite auch als Offline-Datei mit Prüfsumme.</p>
+        <span class="mono-label">Nachrichten auf dem Handy lesen</span>
+        <p>Für <a href="#nachricht">verschlüsselte Nachrichten</a> samt Anhängen braucht der Empfänger keine Installation. Die Datei im Browser öffnen, Passwort eingeben, fertig: <a href="https://sevenshield.de/oeffnen/?lang=de">sevenshield.de/oeffnen</a>. Alles läuft auf dem Gerät, nichts wird hochgeladen. Auf Wunsch gibt es die Seite auch als Offline-Datei mit Prüfsumme.</p>
       </div>
         </div>
         <div class="shot-frame"><img src="sevenerase/img/shield-main.webp?v=2" alt="SevenShield Hauptfenster mit einer verschlüsselten und zwei unverschlüsselten Dateien und Passwortfeld" width="1000" height="1060" loading="lazy"></div>
@@ -183,8 +185,8 @@
       <div class="xrow">
         <div>
           <div class="section-head">
-        <h2>E-Mail-Texte und Anhänge verschlüsseln</h2>
-        <p>Vertrauliches gehört nicht in den E-Mail-Text. Mit SevenShield schreiben Sie die Nachricht in einem eigenen Fenster, hängen bei Bedarf Dateien an und verschicken beides als eine verschlüsselte Datei. Der Empfänger öffnet sie kostenlos.</p>
+        <h2>Vertrauliches gehört nicht in den E-Mail-Text.</h2>
+        <p>Sondern in eine verschlüsselte Datei. Schreiben Sie Ihre Nachricht in SevenShield, hängen Sie bei Bedarf Dateien an und verschicken Sie beides zusammen verschlüsselt. Der Empfänger öffnet sie kostenlos.</p>
       </div>
           <div class="audience-grid">
         <div class="audience-cell">
@@ -222,18 +224,18 @@
     <div class="wrap">
       <div class="trust-item">
         <span class="mono-label">Verschlüsselung</span>
-        <h3>Geprüfte Standardverfahren</h3>
-        <p>SevenShield setzt auf AES-256-GCM und Argon2id statt Eigenentwicklung. Die Sicherheit steckt in etablierten, offen dokumentierten Verfahren, nicht in Geheimhaltung.</p>
+        <h3>Bewährte Verfahren statt Eigenbau</h3>
+        <p>AES-256-GCM und Argon2id sind etabliert und offen dokumentiert. Darauf beruht die Sicherheit, nicht auf Geheimhaltung.</p>
       </div>
       <div class="trust-item">
         <span class="mono-label">Transparenz</span>
-        <h3>Kern-Code einsehbar</h3>
-        <p>Die eigentliche Verschlüsselungslogik wird quelloffen veröffentlicht, damit sie überprüfbar ist.</p>
+        <h3>Nachprüfen statt glauben</h3>
+        <p>Die eigentliche Verschlüsselungslogik wird quelloffen veröffentlicht. Fachleute können sie selbst prüfen.</p>
       </div>
       <div class="trust-item">
         <span class="mono-label">Datenschutz</span>
-        <h3>Keine Cloud-Pflicht</h3>
-        <p>Ihre Dateien bleiben lokal auf Ihrem Rechner. SevenShield sendet nichts an Server, sammelt keine Nutzungsdaten.</p>
+        <h3>Ihre Dateien bleiben bei Ihnen</h3>
+        <p>Alles passiert auf Ihrem Rechner. SevenShield sendet nichts an Server und sammelt keine Nutzungsdaten.</p>
       </div>
     </div>
   </section>
@@ -241,25 +243,25 @@
   <section class="audience">
     <div class="wrap">
       <div class="section-head">
-        <h2>Sensible Datenverwaltung</h2>
-        <p>SevenShield verschlüsselt vertrauliche Unterlagen direkt dort, wo sie täglich bearbeitet werden: in Kanzleien, Praxen, Ingenieurbüros und Laboren.</p>
+        <h2>Für alle, die Vertrauliches auf dem Tisch haben.</h2>
+        <p>SevenShield verschlüsselt dort, wo Sie täglich arbeiten: auf Ihrem eigenen Windows-PC.</p>
       </div>
       <div class="audience-grid">
         <div class="audience-cell">
           <h4>Kanzleien</h4>
-          <p>Verschlüsselt Mandantenakten, Schriftverkehr und Vertragsentwürfe, ohne den Arbeitsablauf zu ändern.</p>
+          <p>Verschlüsselt Mandantenakten, Schriftverkehr und Vertragsentwürfe, damit die Gegenseite nicht mitliest.</p>
         </div>
         <div class="audience-cell">
           <h4>Arztpraxen</h4>
-          <p>Schützt Patientendaten lokal, unabhängig von Praxissoftware oder Cloud-Anbindung.</p>
+          <p>Verschlüsselt Patientendaten auf Ihrem Rechner, unabhängig von Praxissoftware und Cloud.</p>
         </div>
         <div class="audience-cell">
           <h4>Ingenieurbüros</h4>
-          <p>Sichert Baupläne, Kalkulationen und Kundendaten vor unbefugtem Zugriff.</p>
+          <p>Macht Baupläne, Kalkulationen und Kundendaten für Unbefugte unlesbar.</p>
         </div>
         <div class="audience-cell">
           <h4>Labore</h4>
-          <p>Archiviert Analyseergebnisse und Messreihen verschlüsselt, ohne separate Systeme.</p>
+          <p>Legt Analyseergebnisse und Messreihen verschlüsselt ab, ohne ein weiteres System.</p>
         </div>
       </div>
     </div>
@@ -280,30 +282,44 @@
 
   <section class="buy" id="kaufen">
     <div class="wrap">
-      <h2>SevenShield kaufen</h2>
+      <h2>Einmal zahlen. Kein Abo.</h2>
       <div class="buy-card">
-        <div class="buy-price"><p class="buy-lead">SevenShield-Lizenz</p>59 €<small>einmalig, für einen Rechner. Verkaufsstart am 18. Januar 2027</small></div>
+        <div class="buy-price"><p class="buy-lead">SevenShield-Lizenz</p>59 €<small>einmalig, für einen Rechner<span data-until-launch>. Verkaufsstart am 18. Januar 2027</span></small></div>
         <div>
           <ul class="buy-list">
           <li><strong>Ordner verschlüsseln</strong> und verschlüsselte Nachrichten (.7sv) verschicken. Entschlüsseln können Empfänger kostenlos</li>
           <li><strong>SevenErase inklusive</strong>: Die Lizenz schaltet auch alle Lizenzfunktionen von SevenErase auf diesem Rechner frei, ohne Aufpreis</li>
           <li><strong>Rechnung und Lizenzdatei (.lic)</strong> per E-Mail nach dem Kauf</li>
+          <li data-from-launch hidden><strong>So geht es:</strong> <a href="https://github.com/hagenhofweg13-hub/sevenshield-landingpage/releases/latest/download/SevenShield-Setup.exe">SevenShield herunterladen</a> und starten, den angezeigten Geräte-Code per E-Mail senden, Lizenzdatei im Programm laden</li>
           </ul>
-          <a class="btn-primary" href="mailto:support@sevenshield.de?subject=SevenShield%20vormerken&amp;body=Guten%20Tag%2C%0A%0Abitte%20informieren%20Sie%20mich%2C%20sobald%20SevenShield%20erh%C3%A4ltlich%20ist.%0A%0AName%20/%20Firma%3A%0A">Per E-Mail vormerken</a>
+          <a class="btn-primary" data-from-launch hidden href="mailto:support@sevenshield.de?subject=SevenShield%20Lizenz&amp;body=Guten%20Tag%2C%0D%0A%0D%0Aich%20m%C3%B6chte%20eine%20SevenShield-Lizenz%20%2859%20EUR%29%20erwerben.%0D%0A%0D%0AName%20%2F%20Firma%3A%0D%0ARechnungsadresse%3A%0D%0AGer%C3%A4te-Code%20%28aus%20dem%20Programm%29%3A%0D%0A">Lizenz per E-Mail anfragen</a>
+          <a class="btn-primary" data-until-launch href="mailto:support@sevenshield.de?subject=SevenShield%20vormerken&amp;body=Guten%20Tag%2C%0A%0Abitte%20informieren%20Sie%20mich%2C%20sobald%20SevenShield%20erh%C3%A4ltlich%20ist.%0A%0AName%20/%20Firma%3A%0A">Per E-Mail vormerken</a>
           <p class="buy-tax">Als Kleinunternehmer nach § 19 UStG ohne Ausweis von Umsatzsteuer.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="status">
+  <section class="status" data-until-launch>
     <div class="wrap">
       <div class="status-card">
         
         <div class="status-text">
           <h3>Verfügbar ab 18. Januar 2027</h3>
-          <p>Der Verschlüsselungskern steht und ist getestet. Das Programm ist digital signiert. Bis zum Start folgt noch der letzte Feinschliff.</p>
+          <p>Der Verschlüsselungskern steht und ist getestet, das Programm ist digital signiert. Vormerken können Sie sich schon jetzt per E-Mail.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="status" data-from-launch hidden>
+    <div class="wrap">
+      <div class="status-card">
+        <div class="status-text">
+          <h3>SevenShield ist da</h3>
+          <p>Für Windows 10 und 11 (64 Bit), digital signiert. Entschlüsseln ist kostenlos, zum Verschlüsseln und Versenden brauchen Sie eine Lizenz.</p>
+        </div>
+        <a class="btn-primary" href="https://github.com/hagenhofweg13-hub/sevenshield-landingpage/releases/latest/download/SevenShield-Setup.exe">SevenShield herunterladen</a>
       </div>
     </div>
   </section>
@@ -410,6 +426,6 @@
 <script>
 if (location.hash === '#nutzungsbedingungen-sevenerase') { location.replace('/sevenerase/#nutzungsbedingungen-sevenerase'); }
 </script>
-<script src="assets/site.js?v=2" data-root=""></script>
+<script src="assets/site.js?v=3" data-root=""></script>
 </body>
 </html>

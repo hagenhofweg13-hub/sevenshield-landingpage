@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SevenShield: Folder Encryption That Feels Like Windows</title>
-<meta name="description" content="SevenShield encrypts folders with AES-256-GCM and Argon2id. Right-click, password, done. Email text and attachments can be encrypted too. For law firms, medical practices, engineering and lab businesses. Plus free: SevenErase for securely deleting files.">
+<meta name="description" content="SevenShield encrypts folders with AES-256-GCM and Argon2id. Drag in, password, done. Email text and attachments can be encrypted too. For law firms, medical practices, engineering and lab businesses. Plus free: SevenErase for securely deleting files.">
 
 <!-- Sagt Google eindeutig, welche Adresse die offizielle ist. Wichtig,
      falls die Seite jemals über mehrere Adressen erreichbar ist
@@ -30,7 +30,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sevenshield.de/en/">
 <meta property="og:title" content="SevenShield: Folder Encryption That Feels Like Windows">
-<meta property="og:description" content="SevenShield encrypts folders with AES-256-GCM and Argon2id. Right-click, password, done. Email text and attachments can be encrypted too. For law firms, medical practices, engineering and lab businesses.">
+<meta property="og:description" content="SevenShield encrypts folders with AES-256-GCM and Argon2id. Drag in, password, done. Email text and attachments can be encrypted too. For law firms, medical practices, engineering and lab businesses.">
 <meta property="og:image" content="https://sevenshield.de/og-image-en.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -39,7 +39,7 @@
 <!-- Twitter/X-Kartenformat, nutzt dieselben Angaben wie Open Graph. -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SevenShield: Folder Encryption That Feels Like Windows">
-<meta name="twitter:description" content="SevenShield encrypts folders with AES-256-GCM and Argon2id. Right-click, password, done. Email text and attachments can be encrypted too. For law firms, medical practices, engineering and lab businesses.">
+<meta name="twitter:description" content="SevenShield encrypts folders with AES-256-GCM and Argon2id. Drag in, password, done. Email text and attachments can be encrypted too. For law firms, medical practices, engineering and lab businesses.">
 <meta name="twitter:image" content="https://sevenshield.de/og-image-en.png">
 
 <!-- Strukturierte Daten (Schema.org): sagt Google explizit, dass es
@@ -57,6 +57,7 @@
   "offers": {
     "@type": "Offer",
     "price": "59.00",
+    "validFrom": "2027-01-18",
     "priceCurrency": "EUR"
   }
 }
@@ -69,7 +70,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="../sevenshield_apple-touch-icon.png">
 <meta name="theme-color" content="#101214">
 <link rel="preload" href="../fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=2">
+<link rel="stylesheet" href="../assets/site.css?v=3">
 </head>
 <body class="p-shield">
 
@@ -110,19 +111,21 @@
   <section class="hero">
     <div class="wrap">
       <div>
-        <!-- Countdown zum Verkaufsstart. Das Datum steht nur hier in
-             data-launch (Format JJJJ-MM-TT, deutsche Zeit). -->
-        <div class="eyebrow" id="launch" data-launch="2027-01-18"
+        <!-- Countdown zum Verkaufsstart. Das Datum steht in assets/site.js (LAUNCH).
+             Ohne JavaScript bleibt der Text in der Klammer sichtbar. -->
+        <div class="eyebrow" id="launch"
              data-many="Available in {n} days"
              data-one="Available tomorrow"
              data-today="Available from today"
-             data-soon="Available soon">Available from 18 January 2027</div>
-        <h1>Encrypt your data and folders securely.</h1>
-        <p class="lede">Right-click, password, done. SevenShield encrypts files and entire folders right on your PC. Perfect for law firms, medical practices, and businesses that work with sensitive documents, not cryptography.</p>
+             data-now="Available now">Available from 18 January 2027</div>
+        <h1>Your files.<br>For your eyes&nbsp;only.</h1>
+        <p class="lede">Drag in, password, done. SevenShield encrypts files and entire folders right on your PC. Made for law firms, medical practices and businesses without their own IT department.</p>
 
         <div class="hero-actions">
-          <a class="btn-primary" href="mailto:support@sevenshield.de?subject=Reserve%20SevenShield&amp;body=Hello%2C%0A%0Aplease%20let%20me%20know%20as%20soon%20as%20SevenShield%20is%20available.%0A%0AName%20/%20company%3A%0A">Reserve by email</a>
-          <span class="hint">€59 one-time. Quick reply, no newsletter.</span>
+          <a class="btn-primary" data-until-launch href="mailto:support@sevenshield.de?subject=Reserve%20SevenShield&amp;body=Hello%2C%0A%0Aplease%20let%20me%20know%20as%20soon%20as%20SevenShield%20is%20available.%0A%0AName%20/%20company%3A%0A">Reserve by email</a>
+          <span class="hint" data-until-launch>€59 one-time. Quick reply, no newsletter.</span>
+          <a class="btn-primary" data-from-launch hidden href="https://github.com/hagenhofweg13-hub/sevenshield-landingpage/releases/latest/download/SevenShield-Setup.exe">Download SevenShield</a>
+          <span class="hint" data-from-launch hidden>Decrypting is free. License for encrypting: €59 one-time.</span>
         </div>
 
         <div class="hero-facts">
@@ -141,7 +144,7 @@
 
   <section class="cut">
     <div class="wrap">
-      <div class="cut-text"><h2>Drag the shield across the file.</h2><p>On the left, the meeting note is open to anyone. On the right is what remains of it without the password. The file name stays visible. For confidential documents, choose a neutral name before encrypting.</p></div>
+      <div class="cut-text"><h2>Drag the shield across the file.</h2><p>On the left, the open meeting note. On the right, what remains of it without the password. Only the file name stays visible: for confidential documents, choose a neutral name before encrypting.</p></div>
       <div class="stage-box">
         <div class="stage">
           <div class="st-a" aria-hidden="true"><p class="st-file">Mandantenakte_Fischer.pdf</p><p class="st-title">Client file Fischer</p><p class="st-sub">Meeting note, 12 October</p><p>Ms Fischer wants us to review the purchase contract for the house. The seller is asking for a deposit before the financing is in place.</p><p><mark>Confidential: our upper limit is €385,000. The other side does not know this.</mark></p><p>Next appointment on 4 November, 10 am</p></div>
@@ -160,16 +163,16 @@
       <div class="xrow">
         <div class="xtext">
       <div class="section-head">
-        <h2>Send encrypted, don't just store</h2>
-        <p>A locked folder can be shared just like any other file: by email, USB stick, or cloud storage. The recipient only needs SevenShield and the correct password to open it. This way, SevenShield protects sensitive documents in transit too, not just on the hard drive.</p>
+        <h2>Sent out. Still locked.</h2>
+        <p>Share encrypted files by email, USB stick or cloud storage, and encrypted folders by USB stick or cloud storage. The protection travels with them. To open them, the recipient needs SevenShield for Windows and the correct password. Decrypting is free.</p>
       </div>
       <div class="exchange-tip">
         <span class="mono-label">Important when sending</span>
         <p>Share the password through a different channel than the file itself, for example by phone instead of in the same email. Otherwise the encryption loses its purpose.</p>
       </div>
       <div class="exchange-tip">
-        <span class="mono-label">Read on a phone</span>
-        <p>The recipient needs no installation. Open the file in the browser, enter the password, done: <a href="https://sevenshield.de/oeffnen/?lang=en">sevenshield.de/oeffnen</a>. Everything runs on the device, nothing is uploaded. The page is also available as an offline file with a checksum.</p>
+        <span class="mono-label">Read messages on a phone</span>
+        <p>For <a href="#nachricht">encrypted messages</a> and their attachments, the recipient needs no installation. Open the file in the browser, enter the password, done: <a href="https://sevenshield.de/oeffnen/?lang=en">sevenshield.de/oeffnen</a>. Everything runs on the device, nothing is uploaded. The page is also available as an offline file with a checksum.</p>
       </div>
         </div>
         <div class="shot-frame"><img src="../sevenerase/img/shield-main.webp?v=2" alt="SevenShield main window with one encrypted and two unencrypted files and the password field" width="1000" height="1060" loading="lazy"></div>
@@ -182,8 +185,8 @@
       <div class="xrow">
         <div>
           <div class="section-head">
-        <h2>Encrypt email text and attachments</h2>
-        <p>Keep confidential details out of the email body. With SevenShield you write the message in its own window, add files if needed, and send both as one encrypted file. The recipient opens it for free.</p>
+        <h2>Confidential details don’t belong in an email.</h2>
+        <p>They belong in an encrypted file. Write your message in SevenShield, attach files if needed, and send both together, encrypted. The recipient opens it for free.</p>
       </div>
           <div class="audience-grid">
         <div class="audience-cell">
@@ -221,18 +224,18 @@
     <div class="wrap">
       <div class="trust-item">
         <span class="mono-label">Encryption</span>
-        <h3>Proven standard methods</h3>
-        <p>SevenShield relies on AES-256-GCM and Argon2id instead of proprietary methods. Security comes from established, openly documented standards, not secrecy.</p>
+        <h3>Proven methods, not homemade ones</h3>
+        <p>AES-256-GCM and Argon2id are established and openly documented. That is what the security rests on, not secrecy.</p>
       </div>
       <div class="trust-item">
         <span class="mono-label">Transparency</span>
-        <h3>Core code viewable</h3>
-        <p>The actual encryption logic is published as open source so it can be independently verified.</p>
+        <h3>Check it, don’t just trust it</h3>
+        <p>The actual encryption logic is published as open source. Experts can verify it for themselves.</p>
       </div>
       <div class="trust-item">
         <span class="mono-label">Privacy</span>
-        <h3>No cloud required</h3>
-        <p>Your files stay local on your computer. SevenShield sends nothing to servers and collects no usage data.</p>
+        <h3>Your files stay with you</h3>
+        <p>Everything happens on your computer. SevenShield sends nothing to servers and collects no usage data.</p>
       </div>
     </div>
   </section>
@@ -240,25 +243,25 @@
   <section class="audience">
     <div class="wrap">
       <div class="section-head">
-        <h2>Sensitive data management</h2>
-        <p>SevenShield encrypts confidential documents right where they're used every day: in law firms, medical practices, engineering offices, and laboratories.</p>
+        <h2>For everyone with confidential work on their desk.</h2>
+        <p>SevenShield encrypts where you work every day: on your own Windows PC.</p>
       </div>
       <div class="audience-grid">
         <div class="audience-cell">
           <h4>Law firms</h4>
-          <p>Encrypts client files, correspondence, and contract drafts without changing your workflow.</p>
+          <p>Encrypts client files, correspondence and contract drafts, so the other side can’t read along.</p>
         </div>
         <div class="audience-cell">
           <h4>Medical practices</h4>
-          <p>Protects patient data locally, independent of practice management software or cloud connections.</p>
+          <p>Encrypts patient data on your computer, independent of practice software and the cloud.</p>
         </div>
         <div class="audience-cell">
           <h4>Engineering offices</h4>
-          <p>Secures blueprints, calculations, and client data against unauthorized access.</p>
+          <p>Makes blueprints, calculations and client data unreadable for anyone unauthorized.</p>
         </div>
         <div class="audience-cell">
           <h4>Laboratories</h4>
-          <p>Archives analysis results and measurement series encrypted, without separate systems.</p>
+          <p>Stores analysis results and measurement series encrypted, without yet another system.</p>
         </div>
       </div>
     </div>
@@ -279,30 +282,44 @@
 
   <section class="buy" id="kaufen">
     <div class="wrap">
-      <h2>Buy SevenShield</h2>
+      <h2>Pay once. No subscription.</h2>
       <div class="buy-card">
-        <div class="buy-price"><p class="buy-lead">SevenShield license</p>€59<small>one-time, for one computer. Sales start on 18 January 2027</small></div>
+        <div class="buy-price"><p class="buy-lead">SevenShield license</p>€59<small>one-time, for one computer<span data-until-launch>. Sales start on 18 January 2027</span></small></div>
         <div>
           <ul class="buy-list">
           <li><strong>Encrypt folders</strong> and send encrypted messages (.7sv). Recipients can decrypt them for free</li>
           <li><strong>SevenErase included</strong>: the license also unlocks all licensed features of SevenErase on this computer, at no extra charge</li>
           <li><strong>Invoice and license file (.lic)</strong> by email after purchase</li>
+          <li data-from-launch hidden><strong>How it works:</strong> <a href="https://github.com/hagenhofweg13-hub/sevenshield-landingpage/releases/latest/download/SevenShield-Setup.exe">download SevenShield</a> and start it, send the device code shown by email, then load the license file in the program</li>
           </ul>
-          <a class="btn-primary" href="mailto:support@sevenshield.de?subject=Reserve%20SevenShield&amp;body=Hello%2C%0A%0Aplease%20let%20me%20know%20as%20soon%20as%20SevenShield%20is%20available.%0A%0AName%20/%20company%3A%0A">Reserve by email</a>
+          <a class="btn-primary" data-from-launch hidden href="mailto:support@sevenshield.de?subject=SevenShield%20license&amp;body=Hello%2C%0D%0A%0D%0AI%20would%20like%20to%20purchase%20a%20SevenShield%20license%20%28EUR%2059%29.%0D%0A%0D%0AName%20%2F%20company%3A%0D%0AInvoice%20address%3A%0D%0ADevice%20code%20%28from%20the%20program%29%3A%0D%0A">Request a license by email</a>
+          <a class="btn-primary" data-until-launch href="mailto:support@sevenshield.de?subject=Reserve%20SevenShield&amp;body=Hello%2C%0A%0Aplease%20let%20me%20know%20as%20soon%20as%20SevenShield%20is%20available.%0A%0AName%20/%20company%3A%0A">Reserve by email</a>
           <p class="buy-tax">As a small business under § 19 UStG, no VAT is shown.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="status">
+  <section class="status" data-until-launch>
     <div class="wrap">
       <div class="status-card">
         
         <div class="status-text">
           <h3>Available from 18 January 2027</h3>
-          <p>The encryption core is complete and tested. The program is digitally signed. Final polishing will follow before launch.</p>
+          <p>The encryption core is complete and tested, and the program is digitally signed. You can already reserve by email.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="status" data-from-launch hidden>
+    <div class="wrap">
+      <div class="status-card">
+        <div class="status-text">
+          <h3>SevenShield is here</h3>
+          <p>For Windows 10 and 11 (64-bit), digitally signed. Decrypting is free; encrypting and sending require a license.</p>
+        </div>
+        <a class="btn-primary" href="https://github.com/hagenhofweg13-hub/sevenshield-landingpage/releases/latest/download/SevenShield-Setup.exe">Download SevenShield</a>
       </div>
     </div>
   </section>
@@ -414,6 +431,6 @@
 <script>
 if (location.hash === '#nutzungsbedingungen-sevenerase') { location.replace('/en/sevenerase/#nutzungsbedingungen-sevenerase'); }
 </script>
-<script src="../assets/site.js?v=2" data-root="../"></script>
+<script src="../assets/site.js?v=3" data-root="../"></script>
 </body>
 </html>

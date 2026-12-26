@@ -383,3 +383,7 @@ website-update/
 
 # Von Claude abgelegte Dateien, nicht hochladen
 Claude outputs/
+
+
+# Arbeitsgrundlage fuer die Gestaltung, nicht hochladen
+PRODUCT.md

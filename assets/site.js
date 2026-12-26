@@ -61,15 +61,29 @@
   seen.observe(stage);
 })();
 
-// Countdown zum Verkaufsstart in ganzen Tagen, gerechnet bis Mitternacht deutscher Zeit.
+// Verkaufsstart von SevenShield. Das Datum steht nur hier (Format JJJJ-MM-TT,
+// umgeschaltet wird um Mitternacht deutscher Zeit). Ab dann erscheinen alle
+// Elemente mit data-from-launch, die mit data-until-launch verschwinden.
+// Lokale Vorschau: index.html?heute=2027-01-19 (wirkt nur bei file://).
 (function () {
+  var LAUNCH = '2027-01-18';
+  function midnight(s) {
+    var p = s.split('-'), m = +p[1], offset = (m >= 4 && m <= 10) ? 2 : 1;
+    return Date.UTC(+p[0], m - 1, +p[2], -offset);
+  }
+  var now = Date.now();
+  var test = location.protocol === 'file:' && /[?&]heute=(\d{4}-\d\d-\d\d)/.exec(location.search);
+  if (test) now = midnight(test[1]);
+  var left = midnight(LAUNCH) - now;
+  var days = Math.ceil(left / 86400000);
+
+  if (left <= 0) {
+    document.querySelectorAll('[data-until-launch]').forEach(function (e) { e.hidden = true; });
+    document.querySelectorAll('[data-from-launch]').forEach(function (e) { e.hidden = false; });
+  }
   var el = document.getElementById('launch');
-  if (!el) return;
-  var p = el.getAttribute('data-launch').split('-'), m = +p[1];
-  var offset = (m >= 4 && m <= 10) ? 2 : 1;
-  var days = Math.ceil((Date.UTC(+p[0], m - 1, +p[2], -offset) - Date.now()) / 86400000);
-  el.textContent = days > 1 ? el.getAttribute('data-many').replace('{n}', days)
-    : el.getAttribute(days === 1 ? 'data-one' : days === 0 ? 'data-today' : 'data-soon');
+  if (el) el.textContent = days > 1 ? el.getAttribute('data-many').replace('{n}', days)
+    : el.getAttribute(days === 1 ? 'data-one' : days === 0 ? 'data-today' : 'data-now');
 })();
 
 // PDF-Links laden herunter, auch in Safari, das "download" oft ignoriert.
