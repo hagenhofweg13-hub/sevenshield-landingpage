@@ -70,9 +70,10 @@
 <link rel="apple-touch-icon" sizes="180x180" href="../sevenshield_apple-touch-icon.png">
 <meta name="theme-color" content="#101214">
 <link rel="preload" href="../fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/site.css?v=7">
 </head>
 <body class="p-shield">
+<a class="skip" href="#top">Vai al contenuto</a>
 
 <header class="topbar">
   <div class="wrap">
@@ -106,7 +107,7 @@
   </div>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 
   <section class="hero">
     <div class="wrap">
@@ -192,22 +193,22 @@
           <div class="audience-grid">
         <div class="audience-cell">
           <span class="mono-num">01</span>
-          <h4>Scrivi il messaggio</h4>
+          <h3>Scrivi il messaggio</h3>
           <p>Inserisci il testo, con correzione ortografica. Viene crittografato direttamente in memoria e mai salvato in chiaro.</p>
         </div>
         <div class="audience-cell">
           <span class="mono-num">02</span>
-          <h4>Trascina gli allegati</h4>
+          <h3>Trascina gli allegati</h3>
           <p>Aggiungi file con il trascinamento, fino a 20 allegati e 25 MB. Tutto confluisce in un unico file crittografato.</p>
         </div>
         <div class="audience-cell">
           <span class="mono-num">03</span>
-          <h4>Invia la password a parte</h4>
+          <h3>Invia la password a parte</h3>
           <p>SevenShield crea una password propria per questo invio e apre l'email con il file. La tua password principale resta segreta.</p>
         </div>
         <div class="audience-cell">
           <span class="mono-num">04</span>
-          <h4>Il destinatario apre gratis</h4>
+          <h3>Il destinatario apre gratis</h3>
           <p>Con SevenShield e la password il testo compare in una finestra e gli allegati si possono salvare uno alla volta. Decrittografare è gratuito.</p>
         </div>
       </div>
@@ -249,19 +250,19 @@
       </div>
       <div class="audience-grid">
         <div class="audience-cell">
-          <h4>Studi legali</h4>
+          <h3>Studi legali</h3>
           <p>Crittografa fascicoli clienti, corrispondenza e bozze contrattuali, così la controparte non può leggerli.</p>
         </div>
         <div class="audience-cell">
-          <h4>Studi medici</h4>
+          <h3>Studi medici</h3>
           <p>Crittografa i dati dei pazienti sul tuo computer, indipendentemente dal software gestionale e dal cloud.</p>
         </div>
         <div class="audience-cell">
-          <h4>Studi di ingegneria</h4>
+          <h3>Studi di ingegneria</h3>
           <p>Rende planimetrie, calcoli e dati dei clienti illeggibili per chi non è autorizzato.</p>
         </div>
         <div class="audience-cell">
-          <h4>Laboratori</h4>
+          <h3>Laboratori</h3>
           <p>Conserva risultati di analisi e serie di misurazioni in forma crittografata, senza un sistema in più.</p>
         </div>
       </div>
@@ -343,9 +344,9 @@
 </footer>
 
 <section id="impressum" class="wrap">
-  <div class="legal-placeholder">
-    <h2>Note legali</h2>
-    <p><em>Le seguenti note legali sono fornite in tedesco, in conformità con la normativa tedesca (§ 5 DDG).</em></p>
+  <div class="legal-placeholder" lang="de">
+    <h2 lang="it">Note legali</h2>
+    <p lang="it"><em>Le seguenti note legali sono fornite in tedesco, in conformità con la normativa tedesca (§ 5 DDG).</em></p>
     <p><strong>Angaben gemäß § 5 DDG</strong></p>
     <p>
       Dr. Thomas Drescher<br>
@@ -362,10 +363,10 @@
 </section>
 
 <section id="datenschutz" class="wrap">
-  <div class="legal-placeholder">
-    <h2>Informativa sulla privacy</h2>
+  <div class="legal-placeholder" lang="de">
+    <h2 lang="it">Informativa sulla privacy</h2>
 
-    <p><em>La seguente informativa sulla privacy è fornita in tedesco. Contattaci se hai bisogno di chiarimenti in un'altra lingua.</em></p>
+    <p lang="it"><em>La seguente informativa sulla privacy è fornita in tedesco. Contattaci se hai bisogno di chiarimenti in un'altra lingua.</em></p>
 
     <p><strong>1. Verantwortlicher</strong></p>
     <p>Verantwortlich für die Datenverarbeitung auf dieser Website ist die im <a href="#impressum">Impressum</a> genannte Person.</p>
@@ -404,11 +405,11 @@
 </section>
 
 <section id="nutzungsbedingungen" class="wrap">
-  <div class="legal-placeholder">
-    <h2>Termini di utilizzo</h2>
+  <div class="legal-placeholder" lang="de">
+    <h2 lang="it">Termini di utilizzo</h2>
     <p>für die Software „SevenShield"</p>
 
-    <p><em>I seguenti termini di utilizzo sono forniti in tedesco e costituiscono la versione legalmente vincolante. Contattaci in caso di domande.</em></p>
+    <p lang="it"><em>I seguenti termini di utilizzo sono forniti in tedesco e costituiscono la versione legalmente vincolante. Contattaci in caso di domande.</em></p>
 
     <p>Diese Nutzungsbedingungen regeln die Nutzung der Software „SevenShield" (nachfolgend „Software"), bereitgestellt von der im <a href="#impressum">Impressum</a> genannten Person (nachfolgend „Anbieter"). Mit der Installation oder Nutzung der Software erkennt der Nutzer diese Bedingungen an.</p>
 
@@ -441,6 +442,6 @@
 <script>
 if (location.hash === '#nutzungsbedingungen-sevenerase') { location.replace('/it/sevenerase/#nutzungsbedingungen-sevenerase'); }
 </script>
-<script src="../assets/site.js?v=6" data-root="../"></script>
+<script src="../assets/site.js?v=7" data-root="../"></script>
 </body>
 </html>

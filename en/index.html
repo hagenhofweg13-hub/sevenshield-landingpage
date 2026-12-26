@@ -70,9 +70,10 @@
 <link rel="apple-touch-icon" sizes="180x180" href="../sevenshield_apple-touch-icon.png">
 <meta name="theme-color" content="#101214">
 <link rel="preload" href="../fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/site.css?v=7">
 </head>
 <body class="p-shield">
+<a class="skip" href="#top">Skip to content</a>
 
 <header class="topbar">
   <div class="wrap">
@@ -106,7 +107,7 @@
   </div>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 
   <section class="hero">
     <div class="wrap">
@@ -192,22 +193,22 @@
           <div class="audience-grid">
         <div class="audience-cell">
           <span class="mono-num">01</span>
-          <h4>Write the message</h4>
+          <h3>Write the message</h3>
           <p>Type the text, with spell check. It is encrypted directly in memory and never stored as plain text.</p>
         </div>
         <div class="audience-cell">
           <span class="mono-num">02</span>
-          <h4>Drag in attachments</h4>
+          <h3>Drag in attachments</h3>
           <p>Add files by drag and drop, up to 20 attachments and 25 MB. Everything ends up in one encrypted file.</p>
         </div>
         <div class="audience-cell">
           <span class="mono-num">03</span>
-          <h4>Send the password separately</h4>
+          <h3>Send the password separately</h3>
           <p>SevenShield creates a separate password for this shipment and opens the email with the file. Your main password stays secret.</p>
         </div>
         <div class="audience-cell">
           <span class="mono-num">04</span>
-          <h4>Recipient opens it for free</h4>
+          <h3>Recipient opens it for free</h3>
           <p>With SevenShield and the password, the text appears in a window and attachments can be saved one by one. Decrypting costs nothing.</p>
         </div>
       </div>
@@ -249,19 +250,19 @@
       </div>
       <div class="audience-grid">
         <div class="audience-cell">
-          <h4>Law firms</h4>
+          <h3>Law firms</h3>
           <p>Encrypts client files, correspondence and contract drafts, so the other side can’t read along.</p>
         </div>
         <div class="audience-cell">
-          <h4>Medical practices</h4>
+          <h3>Medical practices</h3>
           <p>Encrypts patient data on your computer, independent of practice software and the cloud.</p>
         </div>
         <div class="audience-cell">
-          <h4>Engineering offices</h4>
+          <h3>Engineering offices</h3>
           <p>Makes blueprints, calculations and client data unreadable for anyone unauthorized.</p>
         </div>
         <div class="audience-cell">
-          <h4>Laboratories</h4>
+          <h3>Laboratories</h3>
           <p>Stores analysis results and measurement series encrypted, without yet another system.</p>
         </div>
       </div>
@@ -343,9 +344,9 @@
 </footer>
 
 <section id="impressum" class="wrap">
-  <div class="legal-placeholder">
-    <h2>Legal Notice</h2>
-    <p><em>This legal notice is provided in German, as required by German law (§ 5 DDG).</em></p>
+  <div class="legal-placeholder" lang="de">
+    <h2 lang="en">Legal Notice</h2>
+    <p lang="en"><em>This legal notice is provided in German, as required by German law (§ 5 DDG).</em></p>
     <p><strong>Angaben gemäß § 5 DDG</strong></p>
     <p>
       Dr. Thomas Drescher<br>
@@ -362,10 +363,10 @@
 </section>
 
 <section id="datenschutz" class="wrap">
-  <div class="legal-placeholder">
-    <h2>Privacy Policy</h2>
+  <div class="legal-placeholder" lang="de">
+    <h2 lang="en">Privacy Policy</h2>
 
-    <p><em>The following privacy policy is provided in German. Please contact us if you need clarification in another language.</em></p>
+    <p lang="en"><em>The following privacy policy is provided in German. Please contact us if you need clarification in another language.</em></p>
 
     <p><strong>1. Verantwortlicher</strong></p>
     <p>Verantwortlich für die Datenverarbeitung auf dieser Website ist die im <a href="#impressum">Impressum</a> genannte Person.</p>
@@ -404,11 +405,11 @@
 </section>
 
 <section id="nutzungsbedingungen" class="wrap">
-  <div class="legal-placeholder">
-    <h2>Terms of Use</h2>
+  <div class="legal-placeholder" lang="de">
+    <h2 lang="en">Terms of Use</h2>
     <p>für die Software „SevenShield"</p>
 
-    <p><em>The following terms of use are provided in German and constitute the legally binding version. Please contact us if you have questions.</em></p>
+    <p lang="en"><em>The following terms of use are provided in German and constitute the legally binding version. Please contact us if you have questions.</em></p>
 
     <p>Diese Nutzungsbedingungen regeln die Nutzung der Software „SevenShield" (nachfolgend „Software"), bereitgestellt von der im <a href="#impressum">Impressum</a> genannten Person (nachfolgend „Anbieter"). Mit der Installation oder Nutzung der Software erkennt der Nutzer diese Bedingungen an.</p>
 
@@ -441,6 +442,6 @@
 <script>
 if (location.hash === '#nutzungsbedingungen-sevenerase') { location.replace('/en/sevenerase/#nutzungsbedingungen-sevenerase'); }
 </script>
-<script src="../assets/site.js?v=6" data-root="../"></script>
+<script src="../assets/site.js?v=7" data-root="../"></script>
 </body>
 </html>

@@ -70,9 +70,10 @@
 <link rel="apple-touch-icon" sizes="180x180" href="../sevenshield_apple-touch-icon.png">
 <meta name="theme-color" content="#101214">
 <link rel="preload" href="../fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/site.css?v=7">
 </head>
 <body class="p-shield">
+<a class="skip" href="#top">Aller au contenu</a>
 
 <header class="topbar">
   <div class="wrap">
@@ -106,7 +107,7 @@
   </div>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 
   <section class="hero">
     <div class="wrap">
@@ -192,22 +193,22 @@
           <div class="audience-grid">
         <div class="audience-cell">
           <span class="mono-num">01</span>
-          <h4>Rédiger le message</h4>
+          <h3>Rédiger le message</h3>
           <p>Saisissez le texte, avec correcteur orthographique. Il est chiffré directement en mémoire et jamais enregistré en clair.</p>
         </div>
         <div class="audience-cell">
           <span class="mono-num">02</span>
-          <h4>Glisser les pièces jointes</h4>
+          <h3>Glisser les pièces jointes</h3>
           <p>Ajoutez des fichiers par glisser-déposer, jusqu'à 20 pièces jointes et 25 Mo. Tout se retrouve dans un seul fichier chiffré.</p>
         </div>
         <div class="audience-cell">
           <span class="mono-num">03</span>
-          <h4>Envoyer le mot de passe séparément</h4>
+          <h3>Envoyer le mot de passe séparément</h3>
           <p>SevenShield crée un mot de passe propre à cet envoi et ouvre l'e-mail avec le fichier. Votre mot de passe principal reste secret.</p>
         </div>
         <div class="audience-cell">
           <span class="mono-num">04</span>
-          <h4>Le destinataire l'ouvre gratuitement</h4>
+          <h3>Le destinataire l'ouvre gratuitement</h3>
           <p>Avec SevenShield et le mot de passe, le texte s'affiche dans une fenêtre et les pièces jointes peuvent être enregistrées une à une. Le déchiffrement ne coûte rien.</p>
         </div>
       </div>
@@ -249,19 +250,19 @@
       </div>
       <div class="audience-grid">
         <div class="audience-cell">
-          <h4>Cabinets d'avocats</h4>
+          <h3>Cabinets d'avocats</h3>
           <p>Chiffre les dossiers clients, la correspondance et les projets de contrats, pour que la partie adverse ne puisse pas les lire.</p>
         </div>
         <div class="audience-cell">
-          <h4>Cabinets médicaux</h4>
+          <h3>Cabinets médicaux</h3>
           <p>Chiffre les données patients sur votre ordinateur, indépendamment du logiciel de cabinet et du cloud.</p>
         </div>
         <div class="audience-cell">
-          <h4>Bureaux d'ingénierie</h4>
+          <h3>Bureaux d'ingénierie</h3>
           <p>Rend les plans, calculs et données clients illisibles pour toute personne non autorisée.</p>
         </div>
         <div class="audience-cell">
-          <h4>Laboratoires</h4>
+          <h3>Laboratoires</h3>
           <p>Conserve les résultats d’analyse et les séries de mesures sous forme chiffrée, sans système supplémentaire.</p>
         </div>
       </div>
@@ -343,9 +344,9 @@
 </footer>
 
 <section id="impressum" class="wrap">
-  <div class="legal-placeholder">
-    <h2>Mentions légales</h2>
-    <p><em>Ces mentions légales sont fournies en allemand, conformément à la réglementation allemande (§ 5 DDG).</em></p>
+  <div class="legal-placeholder" lang="de">
+    <h2 lang="fr">Mentions légales</h2>
+    <p lang="fr"><em>Ces mentions légales sont fournies en allemand, conformément à la réglementation allemande (§ 5 DDG).</em></p>
     <p><strong>Angaben gemäß § 5 DDG</strong></p>
     <p>
       Dr. Thomas Drescher<br>
@@ -362,10 +363,10 @@
 </section>
 
 <section id="datenschutz" class="wrap">
-  <div class="legal-placeholder">
-    <h2>Politique de confidentialité</h2>
+  <div class="legal-placeholder" lang="de">
+    <h2 lang="fr">Politique de confidentialité</h2>
 
-    <p><em>La politique de confidentialité suivante est fournie en allemand. Contactez-nous si vous avez besoin de précisions dans une autre langue.</em></p>
+    <p lang="fr"><em>La politique de confidentialité suivante est fournie en allemand. Contactez-nous si vous avez besoin de précisions dans une autre langue.</em></p>
 
     <p><strong>1. Verantwortlicher</strong></p>
     <p>Verantwortlich für die Datenverarbeitung auf dieser Website ist die im <a href="#impressum">Impressum</a> genannte Person.</p>
@@ -404,11 +405,11 @@
 </section>
 
 <section id="nutzungsbedingungen" class="wrap">
-  <div class="legal-placeholder">
-    <h2>Conditions d'utilisation</h2>
+  <div class="legal-placeholder" lang="de">
+    <h2 lang="fr">Conditions d'utilisation</h2>
     <p>für die Software „SevenShield"</p>
 
-    <p><em>Les conditions d'utilisation suivantes sont fournies en allemand et constituent la version juridiquement contraignante. Contactez-nous en cas de question.</em></p>
+    <p lang="fr"><em>Les conditions d'utilisation suivantes sont fournies en allemand et constituent la version juridiquement contraignante. Contactez-nous en cas de question.</em></p>
 
     <p>Diese Nutzungsbedingungen regeln die Nutzung der Software „SevenShield" (nachfolgend „Software"), bereitgestellt von der im <a href="#impressum">Impressum</a> genannten Person (nachfolgend „Anbieter"). Mit der Installation oder Nutzung der Software erkennt der Nutzer diese Bedingungen an.</p>
 
@@ -441,6 +442,6 @@
 <script>
 if (location.hash === '#nutzungsbedingungen-sevenerase') { location.replace('/fr/sevenerase/#nutzungsbedingungen-sevenerase'); }
 </script>
-<script src="../assets/site.js?v=6" data-root="../"></script>
+<script src="../assets/site.js?v=7" data-root="../"></script>
 </body>
 </html>
