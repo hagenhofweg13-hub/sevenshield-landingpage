@@ -81,9 +81,24 @@
     document.querySelectorAll('[data-until-launch]').forEach(function (e) { e.hidden = true; });
     document.querySelectorAll('[data-from-launch]').forEach(function (e) { e.hidden = false; });
   }
+  // Countdown: große Zahl mit Text daneben, ab dem Starttag nur noch Text.
   var el = document.getElementById('launch');
-  if (el) el.textContent = days > 1 ? el.getAttribute('data-many').replace('{n}', days)
-    : el.getAttribute(days === 1 ? 'data-one' : days === 0 ? 'data-today' : 'data-now');
+  if (!el) return;
+  if (days < 1) {
+    el.textContent = el.getAttribute(days === 0 ? 'data-today' : 'data-now');
+    if (days === 0) el.className = 'eyebrow launch-day';
+    return;
+  }
+  function part(tag, text) {
+    var n = document.createElement(tag);
+    n.textContent = text;
+    return n;
+  }
+  var label = part('span', el.getAttribute(days === 1 ? 'data-one' : 'data-many') + ' ');
+  label.appendChild(part('small', el.getAttribute('data-date')));
+  el.textContent = '';
+  el.className = 'countdown';
+  el.append(part('b', days), ' ', label);
 })();
 
 // PDF-Links laden herunter, auch in Safari, das "download" oft ignoriert.

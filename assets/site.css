@@ -312,6 +312,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 
 }
 @media(max-width:640px){.cut .stage{height:440px}.hero-pic{aspect-ratio:1/.86}}
 
+/* Countdown zum Verkaufsstart */
+.countdown{display:flex;align-items:center;gap:20px;margin-bottom:26px}
+.countdown b{font:800 clamp(92px,9.4vw,144px)/.74 var(--display);letter-spacing:-.06em;color:var(--accent);padding:.04em .05em .04em 0;font-variant-numeric:lining-nums}
+.countdown span{font:700 clamp(20px,1.9vw,27px)/1.2 var(--display);letter-spacing:-.015em;color:var(--text);max-width:11em;text-wrap:balance}
+.countdown small{display:block;font:500 17px/1.4 var(--body);letter-spacing:0;color:var(--accent);margin-top:6px}
+.eyebrow.launch-day{font:800 clamp(28px,3vw,42px)/1.1 var(--display);letter-spacing:-.02em}
+
 /* Startseite SevenShield: kräftigerer Auftritt, gleiche Farben, gleicher Aufbau */
 .p-shield .hero h1{font-size:clamp(44px,5.7vw,86px);line-height:.98}
 .p-shield .lede{color:#C6CCD1}
